@@ -75,6 +75,15 @@ Use a styled banner pointing to your live page:
 </a>
 ```
 
+### Option C: Replit Dynamic SVG Widget
+If you deploy this project on **Replit**, the server will host the static player page and generate a dynamic SVG image on the fly. 
+
+To embed the live player directly in your GitHub README, copy and paste this code (replacing the URL with your Replit address):
+```markdown
+[![Now Playing](https://your-replit-url.replit.app/api/lyrics)](https://nynele.github.io/lanyard-profile-card/)
+```
+*(This will fetch your Lanyard status, fetch LRCLIB, parse the lyrics, and output the active verses with Apple’s signature blur and text glow effect dynamically!)*
+
 ---
 
 ## 🔍 How It Works Under the Hood
